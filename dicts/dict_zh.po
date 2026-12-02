@@ -7,34 +7,34 @@ msgstr ""
 "X-Language: zh_CN\n"
 
 msgid "128-bit"
-msgstr "128位"
+msgstr "128 位"
 
 msgid "16-bit"
-msgstr "16位"
+msgstr "16 位"
 
 msgid "256-bit"
-msgstr "256位"
+msgstr "256 位"
 
 msgid "32-bit"
-msgstr "32位"
+msgstr "32 位"
 
 msgid "64-bit"
-msgstr "64位"
+msgstr "64 位"
 
 msgid "8-bit"
-msgstr "8位"
+msgstr "8 位"
 
 msgid "API key"
-msgstr "API密钥"
+msgstr "API 密钥"
 
 msgid "APK tool"
-msgstr "APK工具"
+msgstr "APK 工具"
 
 msgid "About"
 msgstr "关于"
 
 msgid "Action"
-msgstr "处理"
+msgstr "操作"
 
 msgid "Actual Size"
 msgstr "实际大小"
@@ -82,7 +82,7 @@ msgid "Analyzed"
 msgstr "已分析"
 
 msgid "Anchor Volume Descriptor"
-msgstr "Anchor Volume Descriptor"
+msgstr "锚卷描述符"
 
 msgid "Animate"
 msgstr "动画"
@@ -91,16 +91,16 @@ msgid "Appearance"
 msgstr "外观"
 
 msgid "Application"
-msgstr "应用"
+msgstr "应用程序"
 
 msgid "Application Extension"
-msgstr "扩展应用"
+msgstr "应用程序扩展"
 
 msgid "Architecture"
 msgstr "架构"
 
 msgid "Archive"
-msgstr "存档"
+msgstr "归档"
 
 msgid "Archive Explorer"
 msgstr "归档浏览器"
@@ -142,7 +142,7 @@ msgid "Background"
 msgstr "背景"
 
 msgid "Background color"
-msgstr "背景色"
+msgstr "背景颜色"
 
 msgid "Base"
 msgstr "基址"
@@ -160,7 +160,7 @@ msgid "Bind"
 msgstr "绑定"
 
 msgid "Binding"
-msgstr "捆绑"
+msgstr "绑定"
 
 msgid "Bitmap Data"
 msgstr "位图数据"
@@ -175,7 +175,7 @@ msgid "Bookmark"
 msgstr "书签"
 
 msgid "Bookmarks"
-msgstr "书签集"
+msgstr "书签"
 
 msgid "Boot application"
 msgstr "引导应用程序"
@@ -187,7 +187,7 @@ msgid "Bound import"
 msgstr "绑定导入"
 
 msgid "Box"
-msgstr "Box"
+msgstr "盒子"
 
 msgid "Boxes"
 msgstr "Boxes"
@@ -196,7 +196,7 @@ msgid "Breakpoint"
 msgstr "断点"
 
 msgid "Breakpoints"
-msgstr "断点集"
+msgstr "断点"
 
 msgid "Buffer size"
 msgstr "缓存大小"
@@ -205,7 +205,7 @@ msgid "Bugreports"
 msgstr "错误报告"
 
 msgid "Bundle"
-msgstr "包"
+msgstr "捆绑包"
 
 msgid "Byte"
 msgstr "字节"
@@ -241,22 +241,22 @@ msgid "Cannot create YARA compiler"
 msgstr "无法创建YARA编译器"
 
 msgid "Cannot create temporary unpack directory."
-msgstr "无法创建临时解包目录."
+msgstr "无法创建临时解包目录。"
 
 msgid "Cannot decompress"
-msgstr "无法解压"
+msgstr "无法解压缩"
 
 msgid "Cannot fetch release metadata for %1."
-msgstr "无法获取 %1 的元数据."
+msgstr "无法获取 %1 的发布元数据。"
 
 msgid "Cannot find"
-msgstr "无法获取"
+msgstr "无法找到"
 
 msgid "Cannot find ZIP asset %1 in release %2."
-msgstr "无法在 %2 中找到ZIP资源 %1."
+msgstr "在版本 %2 中找不到 ZIP 资源 %1。"
 
 msgid "Cannot find file"
-msgstr "无法获取文件"
+msgstr "找不到文件"
 
 msgid "Cannot fix dump file"
 msgstr "无法修复转储文件"
@@ -301,7 +301,7 @@ msgid "Cannot read file"
 msgstr "无法读取文件"
 
 msgid "Cannot read local info.ini for %1, skipping."
-msgstr "无法读取 %1 的本地 info.ini,已跳过."
+msgstr "无法读取 %1 的本地 info.ini，跳过。"
 
 msgid "Cannot read memory at address"
 msgstr "无法读取地址处的内存"
@@ -337,7 +337,7 @@ msgid "Check for updates"
 msgstr "检查更新"
 
 msgid "Chunk"
-msgstr "数据块"
+msgstr "块"
 
 msgid "Chunks"
 msgstr "数据块"
@@ -361,7 +361,7 @@ msgid "Code pages"
 msgstr "代码页"
 
 msgid "Code section"
-msgstr "代码段"
+msgstr "代码节"
 
 msgid "Collection"
 msgstr "集合"
@@ -379,7 +379,7 @@ msgid "Comment"
 msgstr "注释"
 
 msgid "Comment Extension"
-msgstr "注释扩展块"
+msgstr "注释扩展"
 
 msgid "Compact"
 msgstr "紧凑"
@@ -391,7 +391,7 @@ msgid "Compress"
 msgstr "压缩"
 
 msgid "Compressed"
-msgstr "已压缩"
+msgstr "压缩"
 
 msgid "Compressed Data"
 msgstr "压缩数据"
@@ -430,16 +430,16 @@ msgid "Corrupted data"
 msgstr "损坏的数据"
 
 msgid "Count"
-msgstr "计数"
+msgstr "数量"
 
 msgid "Creator"
 msgstr "创建者"
 
 msgid "Crypter"
-msgstr "密码器"
+msgstr "加密器"
 
 msgid "Cryptor"
-msgstr "加密库"
+msgstr "加密工具"
 
 msgid "Cursor"
 msgstr "光标"
@@ -496,7 +496,7 @@ msgid "Delay import"
 msgstr "延迟导入"
 
 msgid "Demangle"
-msgstr "符号重组"
+msgstr "符号反修饰"
 
 msgid "Dependencies"
 msgstr "依赖关系"
@@ -514,7 +514,7 @@ msgid "Device scan"
 msgstr "设备扫描"
 
 msgid "Diagram"
-msgstr "图解"
+msgstr "图表"
 
 msgid "Dialog"
 msgstr "对话框"
@@ -541,10 +541,10 @@ msgid "Downloaded file is empty"
 msgstr "下载的文件为空"
 
 msgid "Downloaded file is not a valid ZIP archive"
-msgstr "下载的文件不是有效的ZIP归档"
+msgstr "下载的文件不是有效的 ZIP 归档"
 
 msgid "Driver"
-msgstr "驱动"
+msgstr "驱动程序"
 
 msgid "Dump"
 msgstr "转储"
@@ -574,7 +574,7 @@ msgid "Editor"
 msgstr "编辑器"
 
 msgid "Elapsed"
-msgstr "经过"
+msgstr "已用时间"
 
 msgid "Encode"
 msgstr "编码"
@@ -595,13 +595,13 @@ msgid "Entropy"
 msgstr "信息熵"
 
 msgid "Entropy view not implemented yet"
-msgstr "熵视图尚未实现"
+msgstr "信息熵视图尚未实现"
 
 msgid "Entry point"
 msgstr "入口点"
 
 msgid "Entry point section"
-msgstr "入口点段"
+msgstr "入口点节"
 
 msgid "Error"
 msgstr "错误"
@@ -655,7 +655,7 @@ msgid "Failed to create temporary directory"
 msgstr "创建临时目录失败"
 
 msgid "Failed to extract %1."
-msgstr "提取 %1 失败!"
+msgstr "提取 %1 失败。"
 
 msgid "Failed to extract archive: no files extracted"
 msgstr "提取归档失败：未提取任何文件"
@@ -667,7 +667,7 @@ msgid "Failed to initialize ZIP unpacking"
 msgstr "初始化 ZIP 解包失败"
 
 msgid "Failed to open downloaded zip file"
-msgstr "打开下载的 ZIP 文件失败"
+msgstr "无法打开下载的 zip 文件"
 
 msgid "Failed to save image to %1"
 msgstr "保存图像到 %1 失败"
@@ -712,7 +712,7 @@ msgid "Files"
 msgstr "文件"
 
 msgid "Filter"
-msgstr "过滤器"
+msgstr "筛选器"
 
 msgid "Find"
 msgstr "查找"
@@ -748,10 +748,10 @@ msgid "Fonts"
 msgstr "字体"
 
 msgid "Footer"
-msgstr "页脚"
+msgstr "文件尾"
 
 msgid "Form"
-msgstr "表单"
+msgstr "窗体"
 
 msgid "Format"
 msgstr "格式"
@@ -760,7 +760,7 @@ msgid "Format result"
 msgstr "格式化结果"
 
 msgid "Full"
-msgstr "完整"
+msgstr "全部"
 
 msgid "Full screen"
 msgstr "全屏"
@@ -811,7 +811,7 @@ msgid "Gradient"
 msgstr "梯度"
 
 msgid "Graphic Control Extension"
-msgstr "图形控制扩展块"
+msgstr "图形控制扩展"
 
 msgid "Grid"
 msgstr "网格"
@@ -856,7 +856,7 @@ msgid "Hex view not implemented yet"
 msgstr "十六进制视图尚未实现"
 
 msgid "Hide unknown"
-msgstr "十六进制签名"
+msgstr "隐藏未知项"
 
 msgid "Highlight"
 msgstr "高亮"
@@ -865,16 +865,16 @@ msgid "Highlights"
 msgstr "高亮"
 
 msgid "Icon"
-msgstr "Icon"
+msgstr "图标"
 
 msgid "Image"
 msgstr "镜像"
 
 msgid "Image information"
-msgstr "镜像信息"
+msgstr "图像信息"
 
 msgid "Images"
-msgstr "镜像"
+msgstr "图像"
 
 msgid "Import"
 msgstr "导入"
@@ -889,7 +889,7 @@ msgid "Info"
 msgstr "信息"
 
 msgid "Info database update URL"
-msgstr "信息数据库更新地址"
+msgstr "信息数据库更新 URL"
 
 msgid "Information"
 msgstr "信息"
@@ -931,7 +931,7 @@ msgid "Invalid font"
 msgstr "无效字体"
 
 msgid "Invalid format data"
-msgstr "无效数据格式"
+msgstr "无效的格式数据"
 
 msgid "Invalid handle"
 msgstr "无效句柄"
@@ -940,22 +940,22 @@ msgid "Invalid offset"
 msgstr "无效偏移"
 
 msgid "Invalid opcode"
-msgstr "无效的操作码"
+msgstr "无效操作码"
 
 msgid "Invalid parameters provided"
 msgstr "提供的参数无效"
 
 msgid "Invalid release body for %1. Expected date=yyyy-MM-dd."
-msgstr "%1 的发布内容无效,应为 date=yyyy-MM-dd 格式."
+msgstr "%1 的发布正文无效。预期日期为 yyyy-MM-dd。"
 
 msgid "Invalid signature"
 msgstr "无效的签名"
 
 msgid "Invalid size"
-msgstr "无效的大小"
+msgstr "无效大小"
 
 msgid "Issuer"
-msgstr "发行人"
+msgstr "颁发者"
 
 msgid "Joiner"
 msgstr "合并工具"
@@ -970,10 +970,10 @@ msgid "Language"
 msgstr "语言"
 
 msgid "Last"
-msgstr "末尾"
+msgstr "最后一个"
 
 msgid "Last error"
-msgstr "最后错误"
+msgstr "最近错误"
 
 msgid "Lazy binding"
 msgstr "延迟绑定"
@@ -994,7 +994,7 @@ msgid "Licensing"
 msgstr "许可"
 
 msgid "Linker"
-msgstr "链接程序"
+msgstr "链接器"
 
 msgid "Links"
 msgstr "链接"
@@ -1114,7 +1114,7 @@ msgid "Name"
 msgstr "名称"
 
 msgid "Native"
-msgstr "Native"
+msgstr "原生"
 
 msgid "Network error"
 msgstr "网络错误"
@@ -1123,7 +1123,7 @@ msgid "Network error while checking for database updates"
 msgstr "检查数据库更新时发生网络错误"
 
 msgid "New"
-msgstr "新"
+msgstr "新建"
 
 msgid "New version available"
 msgstr "发现新版本"
@@ -1132,7 +1132,7 @@ msgid "Next"
 msgstr "下一个"
 
 msgid "Next visited"
-msgstr "下次访问"
+msgstr "下一个访问项"
 
 msgid "No"
 msgstr "否"
@@ -1144,7 +1144,7 @@ msgid "No image loaded"
 msgstr "未加载图像"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
-msgstr "%1 没有本地 info.ini,将从 GitHub 发布 %2 初始化."
+msgstr "没有 %1 的本地 info.ini。正在从 GitHub 发布 %2 引导。"
 
 msgid "No update available"
 msgstr "未发现更新"
@@ -1156,7 +1156,7 @@ msgid "Nothing found"
 msgstr "未找到"
 
 msgid "Null-terminated"
-msgstr "空终止符"
+msgstr "NULL 终止符"
 
 msgid "Numbers"
 msgstr "数字"
@@ -1216,7 +1216,7 @@ msgid "Overlay"
 msgstr "附加"
 
 msgid "Overlay scan"
-msgstr "叠加数据扫描"
+msgstr "附加扫描"
 
 msgid "PE tool"
 msgstr "PE 工具"
@@ -1225,16 +1225,16 @@ msgid "Package"
 msgstr "包"
 
 msgid "Packer"
-msgstr "打包工具"
+msgstr "打包器"
 
 msgid "Part"
-msgstr "Part"
+msgstr "部分"
 
 msgid "Patch"
 msgstr "补丁"
 
 msgid "Path traversal detected"
-msgstr "检测到路径穿越"
+msgstr "检测到路径遍历"
 
 msgid "Path"
 msgstr "路径"
@@ -1246,7 +1246,7 @@ msgid "Paused"
 msgstr "已暂停"
 
 msgid "Payload"
-msgstr "载荷"
+msgstr "有效数据"
 
 msgid "Personal data"
 msgstr "个人数据"
@@ -1255,7 +1255,7 @@ msgid "Plain Text"
 msgstr "纯文本"
 
 msgid "Plain Text Extension"
-msgstr "纯文本扩展块"
+msgstr "纯文本扩展"
 
 msgid "Platform"
 msgstr "平台"
@@ -1264,13 +1264,13 @@ msgid "Player"
 msgstr "播放器"
 
 msgid "Please restart the application"
-msgstr "请重启应用程序"
+msgstr "请重新启动程序"
 
 msgid "Please run the program as an administrator"
 msgstr "请以管理员身份运行程序"
 
 msgid "Please use valid API key"
-msgstr "请使用有效的 API Key"
+msgstr "请使用有效的 API 密钥"
 
 msgid "Pointer"
 msgstr "指针"
@@ -1279,7 +1279,7 @@ msgid "Position"
 msgstr "位置"
 
 msgid "Previous visited"
-msgstr "上次访问"
+msgstr "上一个访问项"
 
 msgid "Primary Volume Descriptor"
 msgstr "主卷描述符"
@@ -1291,10 +1291,10 @@ msgid "Process"
 msgstr "进程"
 
 msgid "Producer"
-msgstr "生产者"
+msgstr "制作者"
 
 msgid "Profiling"
-msgstr "分析"
+msgstr "性能分析"
 
 msgid "Program name"
 msgstr "程序名称"
@@ -1315,7 +1315,7 @@ msgid "Prototype"
 msgstr "原型"
 
 msgid "Publisher"
-msgstr "出版商"
+msgstr "发布者"
 
 msgid "RIFF Header"
 msgstr "RIFF 头"
@@ -1339,10 +1339,10 @@ msgid "Readonly"
 msgstr "只读"
 
 msgid "Rebase"
-msgstr "变基"
+msgstr "重定位基址"
 
 msgid "Recent files"
-msgstr "最近打开文件"
+msgstr "最近打开的文件"
 
 msgid "Record"
 msgstr "记录"
@@ -1381,10 +1381,10 @@ msgid "Reload"
 msgstr "重新加载"
 
 msgid "Relocs"
-msgstr "重新定位"
+msgstr "重定位"
 
 msgid "Remaining:"
-msgstr "剩余:"
+msgstr "剩余时间："
 
 msgid "Remove"
 msgstr "移除"
@@ -1396,7 +1396,7 @@ msgid "Reserved"
 msgstr "保留"
 
 msgid "Resize"
-msgstr "调整"
+msgstr "调整大小"
 
 msgid "Resource"
 msgstr "资源"
@@ -1426,7 +1426,7 @@ msgid "Run path"
 msgstr "运行路径"
 
 msgid "Running"
-msgstr "运行中"
+msgstr "正在运行"
 
 msgid "Runtime driver"
 msgstr "运行时驱动程序"
@@ -1447,7 +1447,7 @@ msgid "Save Image"
 msgstr "保存镜像"
 
 msgid "Save as"
-msgstr "保存为"
+msgstr "另存为"
 
 msgid "Save backup"
 msgstr "保存备份"
@@ -1462,10 +1462,10 @@ msgid "Save file"
 msgstr "保存文件"
 
 msgid "Save history"
-msgstr "保存历史"
+msgstr "保存历史记录"
 
 msgid "Save last directory"
-msgstr "保存到上次目录"
+msgstr "保存上次的目录"
 
 msgid "Save result"
 msgstr "保存结果"
@@ -1495,10 +1495,10 @@ msgid "Search from"
 msgstr "搜索"
 
 msgid "Search signature"
-msgstr "搜索特征码"
+msgstr "搜索签名"
 
 msgid "Search signatures"
-msgstr "搜索特征码"
+msgstr "搜索签名"
 
 msgid "Search string"
 msgstr "搜索字符串"
@@ -1564,7 +1564,7 @@ msgid "Show Offsets"
 msgstr "显示偏移"
 
 msgid "Show Presentation"
-msgstr "显示效果"
+msgstr "显示呈现"
 
 msgid "Show all"
 msgstr "全部显示"
@@ -1576,7 +1576,7 @@ msgid "Show comments"
 msgstr "显示标注"
 
 msgid "Show detects"
-msgstr "显示检测"
+msgstr "显示检测结果"
 
 msgid "Show in"
 msgstr "显示到"
@@ -1609,16 +1609,16 @@ msgid "Signatures"
 msgstr "签名"
 
 msgid "Signed"
-msgstr "已签名"
+msgstr "有符号"
 
 msgid "Single application"
-msgstr "单个应用程序"
+msgstr "仅允许单实例"
 
 msgid "Size"
 msgstr "大小"
 
 msgid "Size of image"
-msgstr "镜像大小"
+msgstr "映像大小"
 
 msgid "Social Media"
 msgstr "社交媒体"
@@ -1657,28 +1657,28 @@ msgid "Stay on top"
 msgstr "窗口置顶"
 
 msgid "Step into"
-msgstr "步进"
+msgstr "单步进入"
 
 msgid "Step over"
-msgstr "步出"
+msgstr "单步跳过"
 
 msgid "Stop"
 msgstr "停止"
 
 msgid "Stream"
-msgstr "数据流"
+msgstr "流"
 
 msgid "Stream Footer"
-msgstr "数据流尾"
+msgstr "流尾"
 
 msgid "Stream Header"
-msgstr "数据流头"
+msgstr "流头"
 
 msgid "Stream offset"
-msgstr "数据流偏移"
+msgstr "流偏移"
 
 msgid "Stream size"
-msgstr "数据流大小"
+msgstr "流大小"
 
 msgid "Streams"
 msgstr "数据流"
@@ -1750,7 +1750,7 @@ msgid "Table views"
 msgstr "表格视图"
 
 msgid "Tag"
-msgstr "Tag"
+msgstr "标签"
 
 msgid "Tags"
 msgstr "标签"
@@ -1759,7 +1759,7 @@ msgid "Text"
 msgstr "文本"
 
 msgid "Text color"
-msgstr "文本颜色"
+msgstr "文字颜色"
 
 msgid "Text content"
 msgstr "文本内容"
@@ -1792,7 +1792,7 @@ msgid "The signature is present, but specifically disallowed"
 msgstr "签名存在，但已被显式禁用"
 
 msgid "The value copied to clipboard"
-msgstr "复制值到剪贴板"
+msgstr "值已复制到剪贴板"
 
 msgid "Threads"
 msgstr "线程"
@@ -1813,7 +1813,7 @@ msgid "Tool"
 msgstr "工具"
 
 msgid "Tools"
-msgstr "工具集"
+msgstr "工具"
 
 msgid "Total"
 msgstr "总计"
@@ -1825,16 +1825,16 @@ msgid "Trace into"
 msgstr "跟踪进入"
 
 msgid "Trace over"
-msgstr "跟踪越过"
+msgstr "跟踪跳过"
 
 msgid "Trailer"
-msgstr "Trailer"
+msgstr "文件尾"
 
 msgid "Tree"
 msgstr "目录"
 
 msgid "Tree views"
-msgstr "目录视图"
+msgstr "树视图"
 
 msgid "Trojan"
 msgstr "木马"
@@ -1846,7 +1846,7 @@ msgid "Type"
 msgstr "类型"
 
 msgid "U.Size"
-msgstr "U.Size"
+msgstr "U.大小"
 
 msgid "UNKNOWN"
 msgstr "未知"
@@ -1864,25 +1864,25 @@ msgid "Unknown"
 msgstr "未知"
 
 msgid "Unknown compression method"
-msgstr "未知的压缩方法"
+msgstr "未知压缩方法"
 
 msgid "Unpack"
 msgstr "解包"
 
 msgid "Unsigned"
-msgstr "未签名"
+msgstr "无符号"
 
 msgid "Update"
-msgstr "Update"
+msgstr "更新"
 
 msgid "Update information"
 msgstr "更新信息"
 
 msgid "Upload the file for analyze?"
-msgstr "上传这个文件以进行分析吗？"
+msgstr "上传这个文件进行分析吗？"
 
 msgid "Upper"
-msgstr "顶部"
+msgstr "大写"
 
 msgid "Uppercase"
 msgstr "大写字母"
@@ -1891,7 +1891,7 @@ msgid "Use cache"
 msgstr "使用缓存"
 
 msgid "V.Size"
-msgstr "虚拟大小"
+msgstr "V.大小"
 
 msgid "Value"
 msgstr "值"
@@ -1978,7 +1978,7 @@ msgid "extender"
 msgstr "扩展器"
 
 msgid "false"
-msgstr "false"
+msgstr "假"
 
 msgid "kB"
 msgstr "kB"
@@ -1993,5 +1993,5 @@ msgid "packed"
 msgstr "已加壳"
 
 msgid "true"
-msgstr "true"
+msgstr "真"
 
