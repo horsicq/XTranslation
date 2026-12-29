@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Language: de_DE\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.9\n"
 
 msgid "128-bit"
 msgstr "128-Bit"
@@ -284,10 +284,10 @@ msgid "Cannot load database"
 msgstr "Datenbank kann nicht geladen werden"
 
 msgid "Cannot load file"
-msgstr "Kann Datei nicht laden"
+msgstr "Kann die Datei nicht laden"
 
 msgid "Cannot open archive"
-msgstr "Cannot open archive"
+msgstr "Kann nicht das Archiv öffnen"
 
 msgid "Cannot open dump file"
 msgstr "Kann die Dump Datei nicht öffnen"
@@ -296,7 +296,7 @@ msgid "Cannot open file"
 msgstr "Kann die Datei nicht öffnen"
 
 msgid "Cannot open rules file"
-msgstr "Cannot open rules file"
+msgstr "Kann nicht die Regeldateien öffnen"
 
 msgid "Cannot open scan target"
 msgstr "Cannot open scan target"
@@ -545,10 +545,10 @@ msgid "Donate"
 msgstr "Spenden"
 
 msgid "Downloaded file is empty"
-msgstr "Downloaded file is empty"
+msgstr "Heruntergeladene Datei ist leer"
 
 msgid "Downloaded file is not a valid ZIP archive"
-msgstr "Downloaded file is not a valid ZIP archive"
+msgstr "Heruntergeladene Datei ist kein gültiges ZIP Archiv"
 
 msgid "Driver"
 msgstr "Treiber"
@@ -569,13 +569,13 @@ msgid "Edit Flags"
 msgstr "Edit Flags"
 
 msgid "Edit Size"
-msgstr "Edit Size"
+msgstr "Größe ändern"
 
 msgid "Edit String"
-msgstr "Edit String"
+msgstr "Zeichenkette ändern"
 
 msgid "Edit Value"
-msgstr "Edit Value"
+msgstr "Wert ändern"
 
 msgid "Editor"
 msgstr "Editor"
@@ -602,7 +602,7 @@ msgid "Entropy"
 msgstr "Entropie"
 
 msgid "Entropy view not implemented yet"
-msgstr "Entropy view not implemented yet"
+msgstr "Entropieansicht noch nicht implementiert"
 
 msgid "Entry point"
 msgstr "Einstiegspunkt"
@@ -836,7 +836,7 @@ msgid "Hash"
 msgstr "Hash"
 
 msgid "Hash view not implemented yet"
-msgstr "Hash view not implemented yet"
+msgstr "Hashansicht noch nicht implementiert"
 
 msgid "Header"
 msgstr "Header"
@@ -926,19 +926,19 @@ msgid "Invalid"
 msgstr "Ungültig"
 
 msgid "Invalid CRC"
-msgstr "Invalid CRC"
+msgstr "Ungültige CRC"
 
 msgid "Invalid YARA compiler"
-msgstr "Invalid YARA compiler"
+msgstr "Ungültiger YARA compiler"
 
 msgid "Invalid data"
-msgstr "Invalid data"
+msgstr "Ungültige data"
 
 msgid "Invalid font"
 msgstr "Ungültige Schriftart"
 
 msgid "Invalid format data"
-msgstr "Invalid format data"
+msgstr "Ungültige Formatdaten"
 
 msgid "Invalid handle"
 msgstr "Ungültiger Handle"
@@ -980,7 +980,7 @@ msgid "Last"
 msgstr "Letztes"
 
 msgid "Last error"
-msgstr "Last error"
+msgstr "Letzter Fehler"
 
 msgid "Lazy binding"
 msgstr "Lazy Binding"
@@ -1037,7 +1037,7 @@ msgid "Main"
 msgstr "Haupt"
 
 msgid "Main database updated successfully"
-msgstr "Main database updated successfully"
+msgstr "Hauptdatenbank erfolgreich aktualisiert"
 
 msgid "Main module"
 msgstr "Hauptmodul"
@@ -1097,13 +1097,13 @@ msgid "Min length"
 msgstr "Mindestlänge"
 
 msgid "Missing Resources"
-msgstr "Missing Resources"
+msgstr "Fehlende Ressourcen"
 
 msgid "Mode"
 msgstr "Modus"
 
 msgid "Mode is not available for this file type"
-msgstr "Mode is not available for this file type"
+msgstr "Mode ist nicht verfügbar für diesen Dateitypen"
 
 msgid "Modules"
 msgstr "Module"
@@ -1145,10 +1145,10 @@ msgid "No"
 msgstr "Nein"
 
 msgid "No YARA rules were loaded"
-msgstr "No YARA rules were loaded"
+msgstr "Keine YARA Regeln wurden geladen"
 
 msgid "No image loaded"
-msgstr "No image loaded"
+msgstr "Kein Bild geladen"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "No local info.ini for %1. Bootstrapping from GitHub release %2."
@@ -1556,7 +1556,7 @@ msgid "Serial number"
 msgstr "Seriennummer"
 
 msgid "Set system environment variable"
-msgstr "Set system environment variable"
+msgstr "Systemumgebungsvariable setzen"
 
 msgid "Shortcut"
 msgstr "Verknüpfung"
@@ -1856,7 +1856,7 @@ msgid "U.Size"
 msgstr "U.Size"
 
 msgid "UNKNOWN"
-msgstr "UNKNOWN"
+msgstr "Unbekannt"
 
 msgid "Unexpected end of data"
 msgstr "Unexpected end of data"
@@ -1871,10 +1871,10 @@ msgid "Unknown"
 msgstr "Unbekannt"
 
 msgid "Unknown compression method"
-msgstr "Unknown compression method"
+msgstr "Unbekannte Komprimierungsmethode"
 
 msgid "Unpack"
-msgstr "Entpackt"
+msgstr "Entpacken"
 
 msgid "Unsigned"
 msgstr "Unsigniert"
@@ -1964,7 +1964,7 @@ msgid "YARA rules path not found"
 msgstr "YARA rules path not found"
 
 msgid "YARA scan failed"
-msgstr "YARA scan failed"
+msgstr "YARA Scan fehlgeschlagen"
 
 msgid "Zeros"
 msgstr "Nullen"
@@ -1973,10 +1973,10 @@ msgid "Zoom"
 msgstr "Zoomen"
 
 msgid "Zoom In"
-msgstr "Zoom In"
+msgstr "Reinzoomen"
 
 msgid "Zoom Out"
-msgstr "Zoom Out"
+msgstr "Rauszoomen"
 
 msgid "data"
 msgstr "Daten"
@@ -2001,4 +2001,3 @@ msgstr "Gepackt"
 
 msgid "true"
 msgstr "true"
-
