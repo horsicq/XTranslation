@@ -1420,9 +1420,6 @@ msgid "Resize"
 msgstr "Điều chỉnh kích thước"
 
 msgid "Resource"
-msgstr "Nguồn"
-
-msgid "Resource"
 msgstr "Tài nguyên"
 
 msgid "Resource scan"
