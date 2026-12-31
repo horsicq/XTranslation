@@ -6,6 +6,9 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Language: vi_VN\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128-bit"
 
@@ -353,6 +356,9 @@ msgstr "Xóa kết quả"
 
 msgid "Close"
 msgstr "Đóng"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "Code Object"
@@ -716,6 +722,12 @@ msgstr "Bộ lọc"
 
 msgid "Find"
 msgstr "Tìm kiếm"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "First"
@@ -1131,6 +1143,9 @@ msgstr "Có cập nhật mới"
 msgid "Next"
 msgstr "Tiếp theo"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "Đã tới tiếp theo"
 
@@ -1145,6 +1160,9 @@ msgstr "No image loaded"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "No local info.ini for %1. Bootstrapping from GitHub release %2."
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "Không có cập nhật mới"
@@ -1277,6 +1295,9 @@ msgstr "Con trỏ"
 
 msgid "Position"
 msgstr "Vị trí"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "Đã tới trước đó"
@@ -1514,6 +1535,9 @@ msgstr "Tìm kiếm giá trị"
 
 msgid "Search values"
 msgstr "Tìm kiếm nhiều giá trị"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "Mục"
@@ -1994,6 +2018,9 @@ msgstr "chưa nén"
 
 msgid "packed"
 msgstr "nén"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "đúng"

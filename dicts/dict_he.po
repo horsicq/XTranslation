@@ -6,6 +6,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128 סיביות"
 
@@ -353,6 +356,9 @@ msgstr "נקה תוצאה"
 
 msgid "Close"
 msgstr "סגור"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "Code Object"
@@ -716,6 +722,12 @@ msgstr "סינון"
 
 msgid "Find"
 msgstr "חפש"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "ראשון"
@@ -1131,6 +1143,9 @@ msgstr "גרסה חדשה זמינה"
 msgid "Next"
 msgstr "הבא"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "ביקור הבא"
 
@@ -1145,6 +1160,9 @@ msgstr "No image loaded"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "No local info.ini for %1. Bootstrapping from GitHub release %2."
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "אין עדכון זמין"
@@ -1277,6 +1295,9 @@ msgstr "מַצבִּיעַ"
 
 msgid "Position"
 msgstr "מיקום"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "ביקור קודם"
@@ -1511,6 +1532,9 @@ msgstr "חפש ערך"
 
 msgid "Search values"
 msgstr "חפש ערכים"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "אזור"
@@ -1991,6 +2015,9 @@ msgstr "לא דחוס"
 
 msgid "packed"
 msgstr "דחוס"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "אמת"

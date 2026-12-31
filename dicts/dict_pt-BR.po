@@ -6,6 +6,9 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Language: pt_BR\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128 bits"
 
@@ -356,6 +359,9 @@ msgstr "Limpar resultados"
 
 msgid "Close"
 msgstr "Fechar"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "Code Object"
@@ -719,6 +725,12 @@ msgstr "Filtro"
 
 msgid "Find"
 msgstr "Localizar"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "Primeiro"
@@ -1134,6 +1146,9 @@ msgstr "Nova versão disponível"
 msgid "Next"
 msgstr "Próximo"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "Próximo visitado"
 
@@ -1148,6 +1163,9 @@ msgstr "Nenhuma imagem carregada"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "Não há info.ini local para %1. Inicializando a partir da release %2 do GitHub."
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "Nenhuma atualização disponível"
@@ -1280,6 +1298,9 @@ msgstr "Ponteiro"
 
 msgid "Position"
 msgstr "Posição"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "Anterior visitado"
@@ -1514,6 +1535,9 @@ msgstr "Pesquisar valor"
 
 msgid "Search values"
 msgstr "Pesquisar valores"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "Seção"
@@ -1994,6 +2018,9 @@ msgstr "não compactado"
 
 msgid "packed"
 msgstr "compactado"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "verdadeiro"

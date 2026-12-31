@@ -6,6 +6,9 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Language: en_US\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128-bit"
 
@@ -356,6 +359,9 @@ msgstr "Clear result"
 
 msgid "Close"
 msgstr "Close"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "Code Object"
@@ -719,6 +725,12 @@ msgstr "Filter"
 
 msgid "Find"
 msgstr "Find"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "First"
@@ -1134,6 +1146,9 @@ msgstr "New version available"
 msgid "Next"
 msgstr "Next"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "Next visited"
 
@@ -1148,6 +1163,9 @@ msgstr "No image loaded"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "No local info.ini for %1. Bootstrapping from GitHub release %2."
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "No update available"
@@ -1280,6 +1298,9 @@ msgstr "Pointer"
 
 msgid "Position"
 msgstr "Position"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "Previous visited"
@@ -1514,6 +1535,9 @@ msgstr "Search value"
 
 msgid "Search values"
 msgstr "Search values"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "Section"
@@ -1994,6 +2018,9 @@ msgstr "not packed"
 
 msgid "packed"
 msgstr "packed"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "true"

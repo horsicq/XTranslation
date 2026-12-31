@@ -13,6 +13,9 @@ msgstr ""
 "X-Language: fr_FR\n"
 "X-Generator: Poedit 3.6\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128 bits"
 
@@ -360,6 +363,9 @@ msgstr "Nettoyer le resultat"
 
 msgid "Close"
 msgstr "Fermer"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "Code Object"
@@ -723,6 +729,12 @@ msgstr "Filtre"
 
 msgid "Find"
 msgstr "Chercher"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "Premier"
@@ -1138,6 +1150,9 @@ msgstr "Nouvelle version disponible"
 msgid "Next"
 msgstr "Suivant"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "Visite suivante"
 
@@ -1152,6 +1167,9 @@ msgstr "No image loaded"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "No local info.ini for %1. Bootstrapping from GitHub release %2."
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "Aucune mise à jour disponible"
@@ -1284,6 +1302,9 @@ msgstr "Aiguille"
 
 msgid "Position"
 msgstr "Position"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "Visite précédente"
@@ -1518,6 +1539,9 @@ msgstr "Valeur de la recherche"
 
 msgid "Search values"
 msgstr "Recherche de valeurs"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "Section"
@@ -1998,6 +2022,9 @@ msgstr "pas compressé"
 
 msgid "packed"
 msgstr "compressé"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "true"

@@ -13,6 +13,9 @@ msgstr ""
 "X-Language: zh_TW\n"
 "X-Generator: Poedit 3.9\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128位元"
 
@@ -360,6 +363,9 @@ msgstr "清除結果"
 
 msgid "Close"
 msgstr "關閉"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "程式碼物件"
@@ -723,6 +729,12 @@ msgstr "篩選"
 
 msgid "Find"
 msgstr "尋找"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "第一個"
@@ -1138,6 +1150,9 @@ msgstr "有可用的新版本"
 msgid "Next"
 msgstr "下一個"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "下一個造訪的"
 
@@ -1152,6 +1167,9 @@ msgstr "未載入任何影像"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "找不到 %1 的本機 info.ini。將從 GitHub 版本 %2 進行引導。"
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "沒有可用的更新"
@@ -1284,6 +1302,9 @@ msgstr "指標"
 
 msgid "Position"
 msgstr "位置"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "上一個造訪的"
@@ -1518,6 +1539,9 @@ msgstr "搜尋值"
 
 msgid "Search values"
 msgstr "搜尋值"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "區段"
@@ -1998,6 +2022,9 @@ msgstr "未打包"
 
 msgid "packed"
 msgstr "已打包"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "true"

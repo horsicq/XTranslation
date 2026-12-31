@@ -6,6 +6,9 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Language: sv\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128-bitars"
 
@@ -353,6 +356,9 @@ msgstr "Rensa resultat"
 
 msgid "Close"
 msgstr "Stäng"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "Code Object"
@@ -716,6 +722,12 @@ msgstr "Filter"
 
 msgid "Find"
 msgstr "Sök"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "Första"
@@ -1131,6 +1143,9 @@ msgstr "Ny version tillgänglig"
 msgid "Next"
 msgstr "Nästa"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "Nästa besökta"
 
@@ -1145,6 +1160,9 @@ msgstr "No image loaded"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "No local info.ini for %1. Bootstrapping from GitHub release %2."
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "Ingen uppdatering tillgänglig"
@@ -1277,6 +1295,9 @@ msgstr "Pekare"
 
 msgid "Position"
 msgstr "Position"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "Föregående besökta"
@@ -1511,6 +1532,9 @@ msgstr "Sök värde"
 
 msgid "Search values"
 msgstr "Sök värden"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "Sektion"
@@ -1991,6 +2015,9 @@ msgstr "inte packad"
 
 msgid "packed"
 msgstr "packad"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "sant"

@@ -7,6 +7,9 @@ msgstr ""
 "X-Language: ja_JP\n"
 "Last-Translator: coolvitto\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128ビット"
 
@@ -345,6 +348,9 @@ msgstr "結果の消去"
 
 msgid "Close"
 msgstr "閉じる"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code"
 msgstr "コード"
@@ -708,6 +714,12 @@ msgstr "フィルター"
 
 msgid "Find"
 msgstr "検索"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "先頭"
@@ -1126,6 +1138,9 @@ msgstr "新バージョンが利用可能です"
 msgid "Next"
 msgstr "次"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "次の参照項目"
 
@@ -1137,6 +1152,9 @@ msgstr "イメージが読み込まれていません"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "%1 のローカル info.ini が見つかりません。GitHub リリース %2 からブートストラップします。"
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "更新はありません"
@@ -1266,6 +1284,9 @@ msgstr "ポインタ"
 
 msgid "Position"
 msgstr "位置"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "前の参照項目"
@@ -1509,6 +1530,9 @@ msgstr "値を検索"
 
 msgid "Search values"
 msgstr "値を検索"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "セクション"
@@ -1986,6 +2010,9 @@ msgstr "パック済み"
 
 msgid "protection"
 msgstr "保護"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "真"

@@ -6,6 +6,9 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Language: id_ID\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128-bit"
 
@@ -353,6 +356,9 @@ msgstr "Bersihkan hasil"
 
 msgid "Close"
 msgstr "Tutup"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "Code Object"
@@ -716,6 +722,12 @@ msgstr "Filter"
 
 msgid "Find"
 msgstr "Temukan"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "Pertama"
@@ -1131,6 +1143,9 @@ msgstr "Versi terbaru tersedia"
 msgid "Next"
 msgstr "Berikutnya"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "Kunjungan berikutnya"
 
@@ -1145,6 +1160,9 @@ msgstr "No image loaded"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "No local info.ini for %1. Bootstrapping from GitHub release %2."
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "Tidak ada pembaruan yang tersedia"
@@ -1277,6 +1295,9 @@ msgstr "penunjuk"
 
 msgid "Position"
 msgstr "Posisi"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "Kunjungan sebelumnya"
@@ -1511,6 +1532,9 @@ msgstr "Cari nilai"
 
 msgid "Search values"
 msgstr "Cari nilai"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "Bagian"
@@ -1994,6 +2018,9 @@ msgstr "tidak dikemas"
 
 msgid "packed"
 msgstr "dikemas"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "benar"

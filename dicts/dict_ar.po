@@ -7,6 +7,9 @@ msgstr ""
 "&& n%100<=10) ? 3 : n%100>=11 ? 4 : 5);\n"
 "X-Language: ar_SA\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128 بت"
 
@@ -354,6 +357,9 @@ msgstr "حذف النتيجة"
 
 msgid "Close"
 msgstr "إغلاق"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "Code Object"
@@ -717,6 +723,12 @@ msgstr "منقي"
 
 msgid "Find"
 msgstr "ايجاد"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "الأول"
@@ -1132,6 +1144,9 @@ msgstr "إصدار جديد متوفر"
 msgid "Next"
 msgstr "التالي"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "التالي الذي تمت زيارته"
 
@@ -1146,6 +1161,9 @@ msgstr "No image loaded"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "No local info.ini for %1. Bootstrapping from GitHub release %2."
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "لا يوجد تحديثات متوفره"
@@ -1278,6 +1296,9 @@ msgstr "المؤشر"
 
 msgid "Position"
 msgstr "موضع"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "السابق الذي تمت زيارته"
@@ -1512,6 +1533,9 @@ msgstr "بحث عن قيمة"
 
 msgid "Search values"
 msgstr "بحث عن القيم"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "القسم"
@@ -1992,6 +2016,9 @@ msgstr "غير محزوم"
 
 msgid "packed"
 msgstr "محزوم"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "صح"
