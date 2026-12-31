@@ -7,6 +7,9 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Language: ru_RU\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128-битный"
 
@@ -354,6 +357,9 @@ msgstr "Очистить результат"
 
 msgid "Close"
 msgstr "Закрыть"
+
+msgid "Close find bar (Esc)"
+msgstr "Закрыть панель поиска (Esc)"
 
 msgid "Code Object"
 msgstr "Объект кода"
@@ -717,6 +723,12 @@ msgstr "Фильтр"
 
 msgid "Find"
 msgstr "Поиск"
+
+msgid "Find in strings"
+msgstr "Найти в строках"
+
+msgid "Find in strings (%1)"
+msgstr "Найти в строках (%1)"
 
 msgid "First"
 msgstr "Первый"
@@ -1132,6 +1144,9 @@ msgstr "Доступна новая версия"
 msgid "Next"
 msgstr "Далее"
 
+msgid "Next match (Enter)"
+msgstr "Следующее совпадение (Enter)"
+
 msgid "Next visited"
 msgstr "Следующий посещённый"
 
@@ -1146,6 +1161,9 @@ msgstr "Образ не загружен"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "Локальный файл info.ini для %1 не найден. Инициализация из релиза GitHub %2."
+
+msgid "No matches"
+msgstr "Совпадений нет"
 
 msgid "No update available"
 msgstr "Нет доступных обновлений"
@@ -1278,6 +1296,9 @@ msgstr "Указатель"
 
 msgid "Position"
 msgstr "Позиция"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Предыдущее совпадение (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "Предыдущий посещённый"
@@ -1512,6 +1533,9 @@ msgstr "Поиск значения"
 
 msgid "Search values"
 msgstr "Поиск значений"
+
+msgid "Searching..."
+msgstr "Поиск…"
 
 msgid "Section"
 msgstr "Секция"
@@ -1992,6 +2016,9 @@ msgstr "несжатый"
 
 msgid "packed"
 msgstr "сжатый"
+
+msgid "strings found"
+msgstr "строк найдено"
 
 msgid "true"
 msgstr "истина"
