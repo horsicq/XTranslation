@@ -6,6 +6,9 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Language: ko_KR\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128비트"
 
@@ -353,6 +356,9 @@ msgstr "결과 지우기"
 
 msgid "Close"
 msgstr "닫기"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "Code Object"
@@ -716,6 +722,12 @@ msgstr "필터"
 
 msgid "Find"
 msgstr "찾기"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "첫 번째"
@@ -1131,6 +1143,9 @@ msgstr "새 버전 사용 가능"
 msgid "Next"
 msgstr "다음"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "다음 방문"
 
@@ -1145,6 +1160,9 @@ msgstr "No image loaded"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "No local info.ini for %1. Bootstrapping from GitHub release %2."
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "업데이트 없음"
@@ -1277,6 +1295,9 @@ msgstr "포인터"
 
 msgid "Position"
 msgstr "위치"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "이전 방문"
@@ -1511,6 +1532,9 @@ msgstr "값 검색"
 
 msgid "Search values"
 msgstr "값 검색"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "섹션"
@@ -1991,6 +2015,9 @@ msgstr "패킹되지 않음"
 
 msgid "packed"
 msgstr "패킹됨"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "참(true)"

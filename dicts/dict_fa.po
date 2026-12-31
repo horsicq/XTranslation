@@ -7,6 +7,9 @@ msgstr ""
 "X-Language: fa_IR\n"
 "X-Source-Language: C\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128-بیت"
 
@@ -354,6 +357,9 @@ msgstr "پاک کردن نتیجه"
 
 msgid "Close"
 msgstr "بستن"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "Code Object"
@@ -717,6 +723,12 @@ msgstr "فیلتر"
 
 msgid "Find"
 msgstr "پیدا کردن"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "اولین"
@@ -1132,6 +1144,9 @@ msgstr "ورژن جدید موجود است"
 msgid "Next"
 msgstr "بعدی"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "مشاهده بعدی"
 
@@ -1146,6 +1161,9 @@ msgstr "No image loaded"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "No local info.ini for %1. Bootstrapping from GitHub release %2."
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "ورژن جدیدی موجود نیست"
@@ -1278,6 +1296,9 @@ msgstr "اشاره گر"
 
 msgid "Position"
 msgstr "موقعیت"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "مشاهده قبلی"
@@ -1512,6 +1533,9 @@ msgstr "جستجوی مقدار"
 
 msgid "Search values"
 msgstr "جستجوی مقدار"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "بخش"
@@ -1992,6 +2016,9 @@ msgstr "پک نشده"
 
 msgid "packed"
 msgstr "پک شده"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "صحیح"

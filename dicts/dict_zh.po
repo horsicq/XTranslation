@@ -6,6 +6,9 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Language: zh_CN\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128 位"
 
@@ -353,6 +356,9 @@ msgstr "清除结果"
 
 msgid "Close"
 msgstr "关闭"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "代码对象"
@@ -716,6 +722,12 @@ msgstr "筛选器"
 
 msgid "Find"
 msgstr "查找"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "第一个"
@@ -1131,6 +1143,9 @@ msgstr "发现新版本"
 msgid "Next"
 msgstr "下一个"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "下一个访问项"
 
@@ -1145,6 +1160,9 @@ msgstr "未加载图像"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "没有 %1 的本地 info.ini。正在从 GitHub 发布 %2 引导。"
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "未发现更新"
@@ -1277,6 +1295,9 @@ msgstr "指针"
 
 msgid "Position"
 msgstr "位置"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "上一个访问项"
@@ -1511,6 +1532,9 @@ msgstr "搜索值"
 
 msgid "Search values"
 msgstr "搜索值"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "节"
@@ -1991,6 +2015,9 @@ msgstr "未加壳"
 
 msgid "packed"
 msgstr "已加壳"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "真"

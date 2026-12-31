@@ -13,6 +13,9 @@ msgstr ""
 "X-Language: en_US\n"
 "X-Generator: Poedit 3.9\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "128-բիթ"
 
@@ -363,6 +366,9 @@ msgstr "Մաքրել արդյունքը"
 
 msgid "Close"
 msgstr "Փակել"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "Կոդի օբյեկտ"
@@ -726,6 +732,12 @@ msgstr "Զտիչ"
 
 msgid "Find"
 msgstr "Գտնել"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "Առաջին"
@@ -1141,6 +1153,9 @@ msgstr "Հասանելի է նոր տարբերակ"
 msgid "Next"
 msgstr "Հաջորդը"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "Հաջորդ այցելած"
 
@@ -1155,6 +1170,9 @@ msgstr "Պատկեր չի բեռնվել"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "Տեղային info.ini չկա %1-ի համար։ Սկզբնավորում GitHub-ի %2 թողարկումից։"
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "Թարմացումներ չկան"
@@ -1287,6 +1305,9 @@ msgstr "Ցուցիչ"
 
 msgid "Position"
 msgstr "Դիրք"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "Նախորդ այցելած"
@@ -1521,6 +1542,9 @@ msgstr "Որոնել արժեք"
 
 msgid "Search values"
 msgstr "Որոնել արժեքներ"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "Բաժին"
@@ -2001,6 +2025,9 @@ msgstr "փաթեթավորված չէ"
 
 msgid "packed"
 msgstr "փաթեթավորված է"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "ճիշտ"

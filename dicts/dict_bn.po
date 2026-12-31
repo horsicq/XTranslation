@@ -6,6 +6,9 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Language: bn\n"
 
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
 msgid "128-bit"
 msgstr "১২৮-বিট"
 
@@ -353,6 +356,9 @@ msgstr "ফলাফল পরিষ্কার করুন"
 
 msgid "Close"
 msgstr "বন্ধ"
+
+msgid "Close find bar (Esc)"
+msgstr "Close find bar (Esc)"
 
 msgid "Code Object"
 msgstr "Code Object"
@@ -716,6 +722,12 @@ msgstr "ফিল্টার"
 
 msgid "Find"
 msgstr "খুঁজুন"
+
+msgid "Find in strings"
+msgstr "Find in strings"
+
+msgid "Find in strings (%1)"
+msgstr "Find in strings (%1)"
 
 msgid "First"
 msgstr "প্রথম"
@@ -1131,6 +1143,9 @@ msgstr "নতুন সংস্করণ উপলব্ধ"
 msgid "Next"
 msgstr "পরবর্তী"
 
+msgid "Next match (Enter)"
+msgstr "Next match (Enter)"
+
 msgid "Next visited"
 msgstr "পরবর্তী পরিদর্শিত"
 
@@ -1145,6 +1160,9 @@ msgstr "No image loaded"
 
 msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "No local info.ini for %1. Bootstrapping from GitHub release %2."
+
+msgid "No matches"
+msgstr "No matches"
 
 msgid "No update available"
 msgstr "কোন আপডেট নেই"
@@ -1277,6 +1295,9 @@ msgstr "পয়েন্টার"
 
 msgid "Position"
 msgstr "অবস্থান"
+
+msgid "Previous match (Shift+Enter)"
+msgstr "Previous match (Shift+Enter)"
 
 msgid "Previous visited"
 msgstr "পূর্ববর্তী পরিদর্শিত"
@@ -1511,6 +1532,9 @@ msgstr "মান খুঁজুন"
 
 msgid "Search values"
 msgstr "মানসমূহ খুঁজুন"
+
+msgid "Searching..."
+msgstr "Searching..."
 
 msgid "Section"
 msgstr "সেকশন"
@@ -1991,6 +2015,9 @@ msgstr "প্যাক করা নেই"
 
 msgid "packed"
 msgstr "প্যাক করা"
+
+msgid "strings found"
+msgstr "strings found"
 
 msgid "true"
 msgstr "সত্য"
