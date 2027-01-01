@@ -65,7 +65,7 @@ msgid "Adler32"
 msgstr "Adler32"
 
 msgid "Advanced"
-msgstr "Fortgeschritten"
+msgstr "Erweitert"
 
 msgid "Aggressive scan"
 msgstr "Aggressiver Scan"
@@ -311,7 +311,7 @@ msgid "Cannot read file"
 msgstr "Kann die Datei nicht lesen"
 
 msgid "Cannot read local info.ini for %1, skipping."
-msgstr "Cannot read local info.ini for %1, skipping."
+msgstr "Kann die lokale info.ini nicht lesen %1, Überspringe."
 
 msgid "Cannot read memory at address"
 msgstr "Speicher an Adresse kann nicht gelesen werden"
@@ -326,10 +326,10 @@ msgid "Cannot set shortcut"
 msgstr "Kann die Verknüpfung nicht setzen"
 
 msgid "Cannot unpack"
-msgstr "Cannot unpack"
+msgstr "Kann nicht entpackt werden"
 
 msgid "Cannot unpack data"
-msgstr "Cannot unpack data"
+msgstr "Dateien können nicht entpackt werden"
 
 msgid "Cannot write data to file"
 msgstr "Kann keine Daten in die Datei schreiben"
@@ -353,7 +353,7 @@ msgid "Chunks"
 msgstr "Chunks"
 
 msgid "Class info"
-msgstr "Class info"
+msgstr "Klasseninfo"
 
 msgid "Clear"
 msgstr "Leeren"
@@ -365,7 +365,7 @@ msgid "Close"
 msgstr "Schließen"
 
 msgid "Close find bar (Esc)"
-msgstr "Close find bar (Esc)"
+msgstr "Suchleiste schließen (Esc)"
 
 msgid "Code Object"
 msgstr "Code Object"
@@ -665,7 +665,7 @@ msgid "Extractor"
 msgstr "Extraktor"
 
 msgid "Failed to create temporary directory"
-msgstr "Failed to create temporary directory"
+msgstr "Erstellen des temporären Verzeichnisses ist fehlgeschlagen"
 
 msgid "Failed to extract %1."
 msgstr "Failed to extract %1."
@@ -680,7 +680,7 @@ msgid "Failed to initialize ZIP unpacking"
 msgstr "Failed to initialize ZIP unpacking"
 
 msgid "Failed to open downloaded zip file"
-msgstr "Failed to open downloaded zip file"
+msgstr "Fehlgeschlagen die runtergeladene ZIP Datei zu öffnen"
 
 msgid "Failed to save image to %1"
 msgstr "Failed to save image to %1"
@@ -704,7 +704,7 @@ msgid "File name"
 msgstr "Dateiname"
 
 msgid "File name cannot be empty"
-msgstr "File name cannot be empty"
+msgstr "Dateiname kann nicht leer sein"
 
 msgid "File offset"
 msgstr "Datei-Offset"
@@ -731,10 +731,10 @@ msgid "Find"
 msgstr "Suchen"
 
 msgid "Find in strings"
-msgstr "Find in strings"
+msgstr "In Zeichenketten suchen"
 
 msgid "Find in strings (%1)"
-msgstr "Find in strings (%1)"
+msgstr "In Zeichenketten suchen (%1)"
 
 msgid "First"
 msgstr "Erst"
@@ -962,7 +962,7 @@ msgid "Invalid opcode"
 msgstr "Ungültiger Opcode"
 
 msgid "Invalid parameters provided"
-msgstr "Invalid parameters provided"
+msgstr "Ungültiger Parameter angegeben"
 
 msgid "Invalid release body for %1. Expected date=yyyy-MM-dd."
 msgstr "Invalid release body for %1. Expected date=yyyy-MM-dd."
@@ -1139,7 +1139,7 @@ msgid "Network error"
 msgstr "Netzwerk Fehler"
 
 msgid "Network error while checking for database updates"
-msgstr "Network error while checking for database updates"
+msgstr "Netzwerkfehler während dem prüfen der Datenbankupdates"
 
 msgid "New"
 msgstr "Neu"
@@ -1169,7 +1169,7 @@ msgid "No local info.ini for %1. Bootstrapping from GitHub release %2."
 msgstr "No local info.ini for %1. Bootstrapping from GitHub release %2."
 
 msgid "No matches"
-msgstr "No matches"
+msgstr "Keine Ergebnisse"
 
 msgid "No update available"
 msgstr "Kein Update verfügbar"
@@ -1883,7 +1883,7 @@ msgid "UNKNOWN"
 msgstr "Unbekannt"
 
 msgid "Unexpected end of data"
-msgstr "Unexpected end of data"
+msgstr "Unerwate"
 
 msgid "Unicode"
 msgstr "Unicode"
@@ -1979,7 +1979,7 @@ msgid "Wildcard"
 msgstr "Platzhalter"
 
 msgid "Would you like to download them now?"
-msgstr "Would you like to download them now?"
+msgstr "Möchtest du es jetzt herunterladen?"
 
 msgid "Write error"
 msgstr "Schreibfehler"
