@@ -1883,7 +1883,7 @@ msgid "UNKNOWN"
 msgstr "Unbekannt"
 
 msgid "Unexpected end of data"
-msgstr "Unerwate"
+msgstr "Unerwartetes Ende der Daten"
 
 msgid "Unicode"
 msgstr "Unicode"
